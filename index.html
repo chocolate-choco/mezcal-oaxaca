@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mezcal: Raíces de Oaxaca</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f5f1e8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #473628;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        nav a, footer a {
+            color: white;
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        section {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #473628;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .tabla {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #aaa;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #473628;
+            color: white;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 5px;
+            border: 1px solid #777;
+            border-radius: 5px;
+            font: inherit;
+        }
+
+        button {
+            background-color: #473628;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            margin-top: 15px;
+            cursor: pointer;
+            font: inherit;
+        }
+
+        button:hover {
+            background-color: #72583e;
+        }
+
+        a:focus-visible,
+        button:focus-visible,
+        input:focus-visible,
+        textarea:focus-visible {
+            outline: 3px solid #2874a6;
+            outline-offset: 3px;
+        }
+
+        video {
+            width: 100%;
+            height: auto;
+        }
+
+        footer {
+            background-color: #473628;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                gap: 8px;
+            }
+
+            main {
+                padding: 10px;
+            }
+
+            section {
+                padding: 15px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mezcal: Raíces de Oaxaca</h1>
+
+        <nav aria-label="Menú principal">
+            <a href="#inicio">Inicio</a>
+            <a href="#presentacion">Presentación</a>
+            <a href="#productos">Productos</a>
+            <a href="#multimedia">Multimedia</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main id="inicio">
+
+        <section id="presentacion">
+            <h2>Nuestra tradición</h2>
+
+            <img src="agave.jpg"
+                 alt="Cultivo de agave en Oaxaca">
+
+            <p>
+                El mezcal representa una de las tradiciones
+                culturales más importantes de Oaxaca.
+                Su elaboración artesanal refleja los
+                conocimientos, la identidad y el trabajo
+                de las comunidades productoras.
+                Nuestra página busca promover el
+                reconocimiento de esta riqueza cultural.
+            </p>
+        </section>
+
+        <section id="productos">
+            <h2>Variedades de mezcal</h2>
+
+            <div class="tabla">
+                <table>
+                    <caption>Precios ilustrativos en pesos mexicanos</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Variedad</th>
+                            <th scope="col">Presentación</th>
+                            <th scope="col">Precio</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Espadín</td>
+                            <td>750 ml</td>
+                            <td>$450</td>
+                        </tr>
+
+                        <tr>
+                            <td>Tobalá</td>
+                            <td>750 ml</td>
+                            <td>$850</td>
+                        </tr>
+
+                        <tr>
+                            <td>Arroqueño</td>
+                            <td>750 ml</td>
+                            <td>$950</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="multimedia">
+            <h2>Conoce nuestra tradición</h2>
+
+            <p>
+                Descubre la cultura y el proceso artesanal
+                de producción del mezcal oaxaqueño.
+            </p>
+
+            <video controls preload="metadata"
+                   aria-label="Video sobre el mezcal">
+                <source src="mezcal.mp4" type="video/mp4">
+                <track src="subtitulos.vtt"
+                       kind="captions"
+                       srclang="es"
+                       label="Español">
+                Tu navegador no admite videos HTML5.
+            </video>
+        </section>
+
+        <section id="contacto">
+            <h2>Formulario de contacto</h2>
+
+            <form id="formulario">
+
+                <label for="nombre">Nombre completo:</label>
+                <input type="text"
+                       id="nombre"
+                       name="nombre"
+                       autocomplete="name"
+                       minlength="3"
+                       required>
+
+                <label for="correo">Correo electrónico:</label>
+                <input type="email"
+                       id="correo"
+                       name="correo"
+                       autocomplete="email"
+                       required>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje"
+                          name="mensaje"
+                          rows="5"
+                          minlength="10"
+                          required></textarea>
+
+                <button type="submit">Enviar mensaje</button>
+
+                <p id="respuesta" role="status"></p>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2026 Mezcal: Raíces de Oaxaca.
+            Todos los derechos reservados.
+        </p>
+
+        <p>
+            <a href="https://www.facebook.com/">Facebook</a> |
+            <a href="https://www.instagram.com/">Instagram</a> |
+            <a href="https://www.youtube.com/">YouTube</a>
+        </p>
+
+        <p>Proyecto académico - UDEMEX</p>
+    </footer>
+
+    <script>
+        document.getElementById("formulario")
+        .addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            document.getElementById("respuesta")
+            .textContent =
+            "Datos validados correctamente. Envío de demostración.";
+
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
